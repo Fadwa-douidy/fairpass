@@ -1,0 +1,9 @@
+node_modules/
+artifacts/
+cache/
+types/
+coverage/
+dist/
+.ipfs-data/
+.env
+frontend/public/deployment.json
