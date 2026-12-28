@@ -1,5 +1,7 @@
 # FairPass
 
+Groupe : Fadwa Douidy et Rania Chanoun
+
 Billetterie anti-spéculation pour salles indépendantes, sur Ethereum. Les billets sont des NFT à trois niveaux. Ils se revendent au plus à leur prix d'origine, s'échangent à valeur égale et se convertissent entre eux.
 
 - [Présentation du cas d'usage](docs/presentation-cas-usage.md)
